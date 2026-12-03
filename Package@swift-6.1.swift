@@ -25,8 +25,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "NamiPairingFramework",
-            url: "https://github.com/namiai/NamiPairing_iOS/releases/download/5.6.0/NamiPairingFramework.xcframework.zip",
-            checksum: "2ef02404a501a53946b4caf0a987a5c63594c5e54bad13cd53ed0e0fc93969ea"
+            url: "https://github.com/namiai/NamiPairing_iOS/releases/download/5.6.1/NamiPairingFramework.xcframework.zip",
+            checksum: "1a1ce21f7380cee25d1a2ab799e767723d9b5b9c9d9e07246b44d690c3ab5f82"
         ),
         .target(
             name: "NamiPairingCore",
